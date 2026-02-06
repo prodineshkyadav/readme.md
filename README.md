@@ -2,13 +2,13 @@
 
 # 👋 Hi, I'm **Dinesh K Yadav**
 
-### Senior Software Engineer | Full-Stack .NET & Angular Developer  
-📍 Mumbai, India | 14+ Years Experience
+### Senior Software Specialist | Full-Stack .NET & Angular Developer  
+📍 Mumbai, India 
 
 ---
 
 ## 🚀 About Me
-I am a Senior Software Engineer with over **14 years of experience** in designing, developing, and delivering robust software solutions across Banking, Aviation, and Enterprise domains.
+I am a Senior Software Specialist having experience in designing, developing, and delivering robust software solutions across Banking, Aviation, and Enterprise domains.
 
 I specialize in **.NET Core Microservices, Web APIs, and Angular applications**. I am passionate about building scalable systems, writing clean code, and solving real-world problems with technology.
 
